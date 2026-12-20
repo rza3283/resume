@@ -1,0 +1,121 @@
+/* Remy Noel – resume styles. Mobile-first, dark-mode aware, print-friendly. */
+
+:root {
+  --bg: #f4f5f7;
+  --paper: #ffffff;
+  --text: #1f2933;
+  --muted: #52606d;
+  --accent: #1d4e89;
+  --accent-contrast: #ffffff;
+  --rule: #d9dee3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161b;
+    --paper: #1b2128;
+    --text: #e6e9ec;
+    --muted: #a3adb8;
+    --accent: #7db3ee;
+    --accent-contrast: #0d1b2a;
+    --rule: #333c46;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 1rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a { color: var(--accent); }
+
+/* Toolbar / Download button */
+.toolbar {
+  max-width: 8.5in;
+  margin: 0 auto 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn {
+  display: inline-block;
+  padding: .55rem 1.1rem;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn:hover, .btn:focus-visible { opacity: .88; }
+
+/* Paper */
+.resume {
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 1.25rem;
+  background: var(--paper);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, .12);
+}
+
+header { text-align: center; margin-bottom: 1.25rem; }
+h1 { margin: 0; font-size: 1.8rem; letter-spacing: .02em; }
+.title { margin: .15rem 0 .5rem; font-weight: 700; color: var(--accent); font-size: 1.1rem; }
+
+.contact { margin: 0; color: var(--muted); font-size: .95rem; }
+.contact span { display: block; }
+
+h2 {
+  margin: 1.5rem 0 .6rem;
+  padding-bottom: .2rem;
+  font-size: 1rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border-bottom: 2px solid var(--rule);
+}
+
+p { margin: 0 0 .5rem; }
+ul { margin: .3rem 0 0; padding-left: 1.25rem; }
+li { margin-bottom: .25rem; }
+
+.skills { list-style: none; padding-left: 0; }
+
+.job { margin-bottom: 1rem; }
+.job-head { margin: 0; }
+.role, .company { font-weight: 700; }
+.job-meta { color: var(--muted); font-size: .95rem; }
+
+/* Visitor counter */
+.visitors {
+  margin-top: 2rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--rule);
+  text-align: center;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+/* Larger screens */
+@media (min-width: 640px) {
+  body { padding: 2rem 1rem; }
+  .resume { padding: .75in; }
+  h1 { font-size: 2rem; }
+  .contact span { display: inline; }
+  .contact span + span::before { content: "|"; margin: 0 .6rem; color: var(--rule); }
+}
+
+/* Print */
+@media print {
+  :root { --paper: #fff; --text: #000; --muted: #333; --accent: #1d4e89; --rule: #bbb; }
+  body { background: #fff; padding: 0; }
+  .toolbar, .visitors { display: none; }
+  .resume { box-shadow: none; padding: 0; max-width: none; }
+  .contact span { display: inline; }
+  .contact span + span::before { content: "|"; margin: 0 .6rem; }
+}

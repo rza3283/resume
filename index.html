@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remy Noel – Cloud Engineer / DevOps-Focused Professional</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --paper: #ffffff;
+    --text: #1f2933;
+    --muted: #52606d;
+    --accent: #1d4e89;
+    --rule: #d9dee3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161b;
+      --paper: #1b2128;
+      --text: #e6e9ec;
+      --muted: #a3adb8;
+      --accent: #7db3ee;
+      --rule: #333c46;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Calibri, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .resume {
+    max-width: 8.5in;
+    margin: 0 auto;
+    background: var(--paper);
+    padding: 0.75in;
+    box-shadow: 0 2px 12px rgba(0,0,0,.12);
+  }
+  header { text-align: center; margin-bottom: 1.25rem; }
+  h1 { margin: 0; font-size: 2rem; letter-spacing: .02em; }
+  .title { margin: .15rem 0 .5rem; font-weight: 700; color: var(--accent); font-size: 1.1rem; }
+  .contact { margin: 0; color: var(--muted); font-size: .95rem; }
+  .contact span + span::before { content: "|"; margin: 0 .6rem; color: var(--rule); }
+  h2 {
+    font-size: 1rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border-bottom: 2px solid var(--rule);
+    padding-bottom: .2rem;
+    margin: 1.5rem 0 .6rem;
+  }
+  p { margin: 0 0 .5rem; }
+  ul { margin: .3rem 0 0; padding-left: 1.25rem; }
+  li { margin-bottom: .25rem; }
+  .job { margin-bottom: 1rem; }
+  .job-head { margin: 0; }
+  .job-head .role { font-weight: 700; }
+  .job-head .company { font-weight: 700; }
+  .job-meta { color: var(--muted); font-size: .95rem; }
+  .skills { list-style: none; padding-left: 0; }
+  .skills li strong { color: var(--text); }
+  @media (max-width: 600px) {
+    .resume { padding: 1.25rem; }
+    .contact span { display: block; }
+    .contact span + span::before { content: none; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .resume { box-shadow: none; padding: 0; max-width: none; }
+    :root { --paper: #fff; --text: #000; --muted: #333; --accent: #1d4e89; --rule: #bbb; }
+  }
+</style>
+</head>
+<body>
+<main class="resume">
+  <header>
+    <h1>Remy Noel</h1>
+    <p class="title">Cloud Engineer / DevOps-Focused Professional</p>
+    <p class="contact">
+      <span>321-682-9377</span>
+      <span><a href="mailto:Rnoel328@gmail.com">Rnoel328@gmail.com</a></span>
+      <span>Orlando, FL</span>
+      <span>LinkedIn</span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>Cloud Engineer with 10+ years of experience in AWS, Azure, system administration, and cybersecurity. Proven expertise in Infrastructure as Code (IaC), CI/CD, and cloud migrations. Strong background in CMMC, STIG, and ISO compliance. Experienced in Terraform, Python, PowerShell, and Bash for building scalable and secure environments.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li><strong>Cloud:</strong> AWS (EC2, S3, RDS, IAM, Lambda, VPC, DynamoDB, Glue, EventBridge), Microsoft Azure</li>
+      <li><strong>Automation &amp; IaC:</strong> Terraform, PowerShell, Bash, Python, SQL</li>
+      <li><strong>Systems &amp; Networking:</strong> Linux, Windows Server, Active Directory, Microsoft 365, VMware vSphere, TCP/IP, VPC design</li>
+      <li><strong>Security &amp; Compliance:</strong> CMMC, STIGs, ISO, ITAR</li>
+      <li><strong>AI Tools:</strong> Rork, Replit, Lovable, Claude.ai, Gemini, Grok</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+
+    <article class="job">
+      <p class="job-head"><span class="role">IT/AV Field Service Technician (Part-Time)</span> | <span class="company">SmartSource, an ABCOM Technology Group company</span></p>
+      <p class="job-meta">Orlando, FL | Jan 2026 – Present</p>
+      <ul>
+        <li>Configure, prepare, and test computers, printers, and peripherals in the shop for tradeshow and corporate events.</li>
+        <li>Install and operate on-site AV equipment, including microphones, speakers, mixing consoles, projectors, video switchers, and large displays.</li>
+        <li>Deploy event networking, troubleshoot issues in real time, and provide customer-focused support under tight deadlines.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <p class="job-head"><span class="role">Cloud Engineer</span> | <span class="company">Howard Fertilizer &amp; Chemical Co.</span></p>
+      <p class="job-meta">Orlando, FL | Feb 2023 – Jan 2026</p>
+      <ul>
+        <li>Designed and deployed modular Terraform configurations to provision and manage AWS and Azure resources, standardizing environments and accelerating deployments.</li>
+        <li>Secured APIs with AWS Lambda Authorizer and implemented S3 Multi-Region Access Points for high availability.</li>
+        <li>Managed production and development environments in Microsoft Azure.</li>
+        <li>Automated infrastructure provisioning and onboarding using Python, PowerShell, and Bash.</li>
+        <li>Administered Microsoft 365 Exchange, supported enterprise users, and created technical documentation and network diagrams.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <p class="job-head"><span class="role">IT Specialist</span> | <span class="company">.decimal Inc.</span></p>
+      <p class="job-meta">Sanford, FL | Dec 2020 – Feb 2023</p>
+      <ul>
+        <li>Maintained CMMC compliance and worked with auditors to achieve ISO, ITAR, and CMMC compliance.</li>
+        <li>Implemented security policies and documentation with leadership; applied STIGs to secure systems.</li>
+        <li>Supported local and remote users.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <p class="job-head"><span class="role">IT Technician</span> | <span class="company">Far Out Solutions</span></p>
+      <p class="job-meta">Orlando, FL | Aug 2019 – Sep 2020</p>
+      <ul>
+        <li>Resolved user issues via ticketing systems and managed Level 1 and Level 2 escalations.</li>
+        <li>Automated laptop onboarding with Bash; administered Active Directory and virtual environments.</li>
+        <li>Delivered remote support for users and systems.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p><strong>Bachelor of Science</strong> | University of South Florida</p>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>CISM (In Progress)</li>
+      <li>AI Capabilities and Limitations</li>
+      <li>Claude 101</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
