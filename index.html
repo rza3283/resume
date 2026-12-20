@@ -39,6 +39,22 @@
     padding: 0.75in;
     box-shadow: 0 2px 12px rgba(0,0,0,.12);
   }
+  .toolbar {
+    max-width: 8.5in;
+    margin: 0 auto 1rem;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .download-button {
+    display: inline-block;
+    padding: .55rem 1.1rem;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .download-button:hover, .download-button:focus-visible { opacity: .88; }
   header { text-align: center; margin-bottom: 1.25rem; }
   h1 { margin: 0; font-size: 2rem; letter-spacing: .02em; }
   .title { margin: .15rem 0 .5rem; font-weight: 700; color: var(--accent); font-size: 1.1rem; }
@@ -70,12 +86,16 @@
   }
   @media print {
     body { background: #fff; padding: 0; }
+    .toolbar { display: none; }
     .resume { box-shadow: none; padding: 0; max-width: none; }
     :root { --paper: #fff; --text: #000; --muted: #333; --accent: #1d4e89; --rule: #bbb; }
   }
 </style>
 </head>
 <body>
+<nav class="toolbar" aria-label="Resume actions">
+  <a class="download-button" href="Remy_Noel_Resume%20%281%29.pdf" download="Remy_Noel_Resume.pdf">Download resume as PDF</a>
+</nav>
 <main class="resume">
   <header>
     <h1>Remy Noel</h1>
