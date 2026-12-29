@@ -8,3 +8,13 @@ I made my resume into a static web page using Azure Static Web App for hosting a
 Also, implemented security policies for the site headers.
 
 
+
+Azure Resource Group: Resource Group Name
+│
+├── Static Web Apps
+│   └── Static Web Hosting & APIs
+│
+└── Application Insights
+    └── Application Logging & Monitoring
+
+
